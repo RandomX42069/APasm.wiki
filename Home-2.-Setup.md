@@ -1,1 +1,0 @@
-[Home](Home/2. Setup)
