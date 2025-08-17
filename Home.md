@@ -9,10 +9,10 @@ Welcome to the APasm Library wiki! APasm is a Python library for working with as
 - [Quick Start](https://github.com/RandomX42069/APasm/wiki/1.-Getting-Started): A beginner’s guide to using APasm.
 
 ## About
-APasm is an open-source project hosted on [GitHub](https://github.com/RandomX42069/APasm). Explore the repository for source code, issues, and contributions.
+APasm is an open-source project hosted on both [GitHub](https://github.com/RandomX42069/APasm) and [PyPI](https://pypi.org/project/APasm/1.0.1/). Explore the repository for source code, issues, and contributions.
 
 ## Contribute
 APasm doesn't allow contributions.
 
 ---
-*Last updated: August 16, 2025*
+*Last updated: August 17, 2025*
