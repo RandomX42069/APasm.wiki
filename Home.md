@@ -1,4 +1,4 @@
-# APasm Library
+# APasm(Python-Assembly) Library
 
 Welcome to the APasm Library wiki! APasm is a Python library for working with assembly code, designed to simplify low-level programming tasks. This wiki provides documentation, guides, and resources for using APasm effectively.
 
